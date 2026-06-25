@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Company Listings</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>Company Listings</h1>
+
+<input
+type="text"
+id="search"
+placeholder="Search Company">
+
+<!-- Company 1 -->
+
+<div class="card company">
+
+<img
+src="images/tcs.png"
+width="120">
+
+<h2>TCS</h2>
+
+<p><b>Role:</b> Software Developer</p>
+
+<p><b>Location:</b> Bangalore</p>
+
+<p><b>Package:</b> 6 LPA</p>
+
+<p><b>Eligibility:</b> CGPA 7+</p>
+
+<p><b>Skills:</b> HTML, CSS, JavaScript</p>
+
+<p><b>Apply Before:</b> 30 July 2026</p>
+
+<p><b>Recruitment:</b></p>
+
+<ul>
+
+<li>Aptitude Test</li>
+
+<li>Technical Interview</li>
+
+<li>HR Interview</li>
+
+</ul>
+
+<button onclick="showDetails(
+'TCS',
+'Software Developer',
+'6 LPA',
+'CGPA 7+',
+'HTML CSS JS'
+)">
+
+View Details
+
+</button>
+
+<a href="apply.html">
+
+<button>
+
+Apply
+
+</button>
+
+</a>
+
+</div>
+
+<br>
+
+<!-- Company 2 -->
+
+<div class="card company">
+
+<img
+src="images/infosys.png"
+width="120">
+
+<h2>Infosys</h2>
+
+<p><b>Role:</b> Analyst</p>
+
+<p><b>Location:</b> Kochi</p>
+
+<p><b>Package:</b> 5 LPA</p>
+
+<p><b>Eligibility:</b> CGPA 6.5+</p>
+
+<p><b>Skills:</b> Python, SQL</p>
+
+<p><b>Apply Before:</b> 10 August 2026</p>
+
+<p><b>Recruitment:</b></p>
+
+<ul>
+
+<li>Online Test</li>
+
+<li>Technical Round</li>
+
+<li>HR Round</li>
+
+</ul>
+
+<button onclick="showDetails(
+'Infosys',
+'Analyst',
+'5 LPA',
+'CGPA 6.5+',
+'Python SQL'
+)">
+
+View Details
+
+</button>
+
+<a href="apply.html">
+
+<button>
+
+Apply
+
+</button>
+
+</a>
+
+</div>
+
+<!-- Popup -->
+
+<div id="popup">
+
+<h2 id="name"></h2>
+
+<p id="role"></p>
+
+<p id="package"></p>
+
+<p id="eligibility"></p>
+
+<p id="skills"></p>
+
+<button onclick="closePopup()">
+
+Close
+
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
